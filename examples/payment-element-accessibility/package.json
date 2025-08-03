@@ -1,0 +1,16 @@
+{
+  "name": "@stripe/stripe-js-payment-element-accessibility-example",
+  "version": "1.0.0",
+  "description": "Stripe.js Payment Element accessibility example",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "file:../.."
+  },
+  "devDependencies": {
+    "parcel": "^2.0.0"
+  }
+}
