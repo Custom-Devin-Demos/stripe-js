@@ -11,9 +11,14 @@ import {loadStripe} from '@stripe/stripe-js';
   form.appendChild(button);
   rootNode.appendChild(form);
 
-  // setup Stripe.js and Elements
+  // setup Stripe.js and Elements with accessibility configuration
   const stripe = await loadStripe('pk_test_TYooMQauvdEDq54NiTphI7jx');
-  const elements = stripe.elements();
+  const elements = stripe.elements({
+    appearance: {
+      labels: 'above', // Ensures labels appear above form fields for accessibility
+      theme: 'stripe',
+    },
+  });
 
   // setup card Element
   const cardElement = elements.create('card', {});
