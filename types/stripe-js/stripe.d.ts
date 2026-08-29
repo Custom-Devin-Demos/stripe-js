@@ -1369,7 +1369,7 @@ export type EphemeralKeyNonceResult =
   You can find more details about how Radar uses this data by reading about how Radar performs [advanced fraud detection](https://stripe.com/docs/disputes/prevention/advanced-fraud-detection).
   */
 export type RadarSessionPayload =
-  | {radarSession: Record<any, any>; error?: undefined}
+  | {radarSession: Record<string, unknown>; error?: undefined}
   | {radarSession?: undefined; error: StripeError};
 
 export interface WrapperLibrary {

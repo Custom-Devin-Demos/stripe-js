@@ -6,15 +6,15 @@ export type StripeIssuingCardCopyButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'click',
-    handler: (event: {elementType: 'issuingCardCopyButton'}) => any
+    handler: (event: {elementType: 'issuingCardCopyButton'}) => unknown
   ): StripeIssuingCardCopyButtonElement;
   once(
     eventType: 'click',
-    handler: (event: {elementType: 'issuingCardCopyButton'}) => any
+    handler: (event: {elementType: 'issuingCardCopyButton'}) => unknown
   ): StripeIssuingCardCopyButtonElement;
   off(
     eventType: 'click',
-    handler?: (event: {elementType: 'issuingCardCopyButton'}) => any
+    handler?: (event: {elementType: 'issuingCardCopyButton'}) => unknown
   ): StripeIssuingCardCopyButtonElement;
 
   /**

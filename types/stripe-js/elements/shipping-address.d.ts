@@ -7,15 +7,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeShippingAddressElementChangeEvent) => any
+    handler: (event: StripeShippingAddressElementChangeEvent) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'change',
-    handler: (event: StripeShippingAddressElementChangeEvent) => any
+    handler: (event: StripeShippingAddressElementChangeEvent) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeShippingAddressElementChangeEvent) => any
+    handler?: (event: StripeShippingAddressElementChangeEvent) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -23,15 +23,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'shippingAddress'}) => any
+    handler?: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -39,15 +39,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'shippingAddress'}) => any
+    handler?: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -55,15 +55,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'shippingAddress'}) => any
+    handler?: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -71,15 +71,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'shippingAddress'}) => any
+    handler?: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -90,21 +90,21 @@ export type StripeShippingAddressElement = StripeElementBase & {
     handler: (event: {
       elementType: 'shippingAddress';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'loaderror',
     handler: (event: {
       elementType: 'shippingAddress';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'loaderror',
     handler?: (event: {
       elementType: 'shippingAddress';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeShippingAddressElement;
 
   /**
@@ -112,15 +112,15 @@ export type StripeShippingAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   once(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'shippingAddress'}) => any
+    handler: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
   off(
     eventType: 'loaderstart',
-    handler?: (event: {elementType: 'shippingAddress'}) => any
+    handler?: (event: {elementType: 'shippingAddress'}) => unknown
   ): StripeShippingAddressElement;
 
   /**

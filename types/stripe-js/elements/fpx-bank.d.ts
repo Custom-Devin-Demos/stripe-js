@@ -11,15 +11,15 @@ export type StripeFpxBankElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeFpxBankElementChangeEvent) => any
+    handler: (event: StripeFpxBankElementChangeEvent) => unknown
   ): StripeFpxBankElement;
   once(
     eventType: 'change',
-    handler: (event: StripeFpxBankElementChangeEvent) => any
+    handler: (event: StripeFpxBankElementChangeEvent) => unknown
   ): StripeFpxBankElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeFpxBankElementChangeEvent) => any
+    handler?: (event: StripeFpxBankElementChangeEvent) => unknown
   ): StripeFpxBankElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeFpxBankElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'fpxBank'}) => any
+    handler?: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeFpxBankElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'fpxBank'}) => any
+    handler?: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeFpxBankElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'fpxBank'}) => any
+    handler?: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeFpxBankElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'fpxBank'}) => any
+    handler: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'fpxBank'}) => any
+    handler?: (event: {elementType: 'fpxBank'}) => unknown
   ): StripeFpxBankElement;
 
   /**

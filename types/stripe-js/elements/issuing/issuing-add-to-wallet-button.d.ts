@@ -6,15 +6,15 @@ export type StripeIssuingAddToWalletButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'click',
-    handler: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
   once(
     eventType: 'click',
-    handler: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
   off(
     eventType: 'click',
-    handler?: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler?: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
 
   /**
@@ -22,15 +22,15 @@ export type StripeIssuingAddToWalletButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'success',
-    handler: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
   once(
     eventType: 'success',
-    handler: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
   off(
     eventType: 'success',
-    handler?: (event: {elementType: 'issuingAddToWalletButton'}) => any
+    handler?: (event: {elementType: 'issuingAddToWalletButton'}) => unknown
   ): StripeIssuingAddToWalletButtonElement;
 
   /**

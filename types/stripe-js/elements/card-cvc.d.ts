@@ -11,15 +11,15 @@ export type StripeCardCvcElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeCardCvcElementChangeEvent) => any
+    handler: (event: StripeCardCvcElementChangeEvent) => unknown
   ): StripeCardCvcElement;
   once(
     eventType: 'change',
-    handler: (event: StripeCardCvcElementChangeEvent) => any
+    handler: (event: StripeCardCvcElementChangeEvent) => unknown
   ): StripeCardCvcElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeCardCvcElementChangeEvent) => any
+    handler?: (event: StripeCardCvcElementChangeEvent) => unknown
   ): StripeCardCvcElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeCardCvcElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'cardCvc'}) => any
+    handler?: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeCardCvcElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'cardCvc'}) => any
+    handler?: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeCardCvcElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'cardCvc'}) => any
+    handler?: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeCardCvcElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'cardCvc'}) => any
+    handler: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'cardCvc'}) => any
+    handler?: (event: {elementType: 'cardCvc'}) => unknown
   ): StripeCardCvcElement;
 
   /**

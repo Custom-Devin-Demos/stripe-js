@@ -7,15 +7,15 @@ export type StripeCurrencySelectorElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'currencySelector'}) => any
+    handler?: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
 
   /**
@@ -23,15 +23,15 @@ export type StripeCurrencySelectorElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'currencySelector'}) => any
+    handler?: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
 
   /**
@@ -39,15 +39,15 @@ export type StripeCurrencySelectorElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'currencySelector'}) => any
+    handler?: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
 
   /**
@@ -55,15 +55,15 @@ export type StripeCurrencySelectorElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'currencySelector'}) => any
+    handler: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'currencySelector'}) => any
+    handler?: (event: {elementType: 'currencySelector'}) => unknown
   ): StripeCurrencySelectorElement;
 
   /**
@@ -74,20 +74,20 @@ export type StripeCurrencySelectorElement = StripeElementBase & {
     handler: (event: {
       elementType: 'currencySelector';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCurrencySelectorElement;
   once(
     eventType: 'loaderror',
     handler: (event: {
       elementType: 'currencySelector';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCurrencySelectorElement;
   off(
     eventType: 'loaderror',
     handler?: (event: {
       elementType: 'currencySelector';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCurrencySelectorElement;
 };

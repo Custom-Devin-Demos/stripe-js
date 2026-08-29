@@ -11,15 +11,15 @@ export type StripeIdealBankElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeIdealBankElementChangeEvent) => any
+    handler: (event: StripeIdealBankElementChangeEvent) => unknown
   ): StripeIdealBankElement;
   once(
     eventType: 'change',
-    handler: (event: StripeIdealBankElementChangeEvent) => any
+    handler: (event: StripeIdealBankElementChangeEvent) => unknown
   ): StripeIdealBankElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeIdealBankElementChangeEvent) => any
+    handler?: (event: StripeIdealBankElementChangeEvent) => unknown
   ): StripeIdealBankElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeIdealBankElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'idealBank'}) => any
+    handler?: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeIdealBankElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'idealBank'}) => any
+    handler?: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeIdealBankElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'idealBank'}) => any
+    handler?: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeIdealBankElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'idealBank'}) => any
+    handler: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'idealBank'}) => any
+    handler?: (event: {elementType: 'idealBank'}) => unknown
   ): StripeIdealBankElement;
 
   /**

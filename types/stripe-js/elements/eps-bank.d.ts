@@ -11,15 +11,15 @@ export type StripeEpsBankElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeEpsBankElementChangeEvent) => any
+    handler: (event: StripeEpsBankElementChangeEvent) => unknown
   ): StripeEpsBankElement;
   once(
     eventType: 'change',
-    handler: (event: StripeEpsBankElementChangeEvent) => any
+    handler: (event: StripeEpsBankElementChangeEvent) => unknown
   ): StripeEpsBankElement;
   off(
     eventType: 'change',
-    handler: (event: StripeEpsBankElementChangeEvent) => any
+    handler: (event: StripeEpsBankElementChangeEvent) => unknown
   ): StripeEpsBankElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeEpsBankElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   off(
     eventType: 'ready',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeEpsBankElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   off(
     eventType: 'focus',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeEpsBankElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   off(
     eventType: 'blur',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeEpsBankElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
   off(
     eventType: 'escape',
-    handler: (event: {elementType: 'epsBank'}) => any
+    handler: (event: {elementType: 'epsBank'}) => unknown
   ): StripeEpsBankElement;
 
   /**

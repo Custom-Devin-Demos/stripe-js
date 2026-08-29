@@ -11,15 +11,15 @@ export type StripeIbanElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeIbanElementChangeEvent) => any
+    handler: (event: StripeIbanElementChangeEvent) => unknown
   ): StripeIbanElement;
   once(
     eventType: 'change',
-    handler: (event: StripeIbanElementChangeEvent) => any
+    handler: (event: StripeIbanElementChangeEvent) => unknown
   ): StripeIbanElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeIbanElementChangeEvent) => any
+    handler?: (event: StripeIbanElementChangeEvent) => unknown
   ): StripeIbanElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeIbanElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'iban'}) => any
+    handler?: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeIbanElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'iban'}) => any
+    handler?: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeIbanElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'iban'}) => any
+    handler?: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeIbanElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'iban'}) => any
+    handler: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'iban'}) => any
+    handler?: (event: {elementType: 'iban'}) => unknown
   ): StripeIbanElement;
 
   /**

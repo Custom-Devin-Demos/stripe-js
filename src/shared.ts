@@ -36,7 +36,7 @@ export const findScript = (): HTMLScriptElement | null => {
   for (let i = 0; i < scripts.length; i++) {
     const script = scripts[i];
 
-    if (!isStripeJSURL(script.src)) {
+    if (!script || !isStripeJSURL(script.src)) {
       continue;
     }
 
@@ -65,12 +65,28 @@ const injectScript = (params: null | LoadParams): HTMLScriptElement => {
   return script;
 };
 
-const registerWrapper = (stripe: any, startTime: number): void => {
-  if (!stripe || !stripe._registerWrapper) {
+// `_registerWrapper` and `version` are present at runtime but are not part of
+// the public Stripe.js typings.
+interface StripeInternals {
+  _registerWrapper?: (wrapper: {
+    name: string;
+    version: string;
+    startTime: number;
+  }) => void;
+}
+
+interface StripeConstructorInternals {
+  version?: string | number;
+}
+
+const registerWrapper = (stripe: Stripe | null, startTime: number): void => {
+  const internals = stripe as (Stripe & StripeInternals) | null;
+
+  if (!internals || !internals._registerWrapper) {
     return;
   }
 
-  stripe._registerWrapper({name: 'stripe-js', version: _VERSION, startTime});
+  internals._registerWrapper({name: 'stripe-js', version: _VERSION, startTime});
 };
 
 let stripePromise: Promise<StripeConstructor | null> | null = null;
@@ -78,7 +94,7 @@ let stripePromise: Promise<StripeConstructor | null> | null = null;
 let onErrorListener: ((cause?: unknown) => void) | null = null;
 let onLoadListener: (() => void) | null = null;
 
-const onError = (reject: (reason?: any) => void) => (cause?: unknown) => {
+const onError = (reject: (reason?: unknown) => void) => (cause?: unknown) => {
   reject(new Error('Failed to load Stripe.js', {cause}));
 };
 
@@ -86,7 +102,7 @@ const onLoad = (
   resolve: (
     value: StripeConstructor | PromiseLike<StripeConstructor | null> | null
   ) => void,
-  reject: (reason?: any) => void
+  reject: (reason?: unknown) => void
 ) => () => {
   if (window.Stripe) {
     resolve(window.Stripe);
@@ -171,8 +187,12 @@ export const initStripe = (
   const pk = args[0];
   const isTestKey = pk.match(/^pk_test/);
 
-  // @ts-expect-error this is not publicly typed
-  const version = runtimeVersionToUrlVersion(maybeStripe.version);
+  const {version: runtimeVersion} = maybeStripe as StripeConstructor &
+    StripeConstructorInternals;
+  const version =
+    runtimeVersion === undefined
+      ? undefined
+      : runtimeVersionToUrlVersion(runtimeVersion);
   const expectedVersion = RELEASE_TRAIN;
   if (isTestKey && version !== expectedVersion) {
     console.warn(
@@ -185,8 +205,7 @@ export const initStripe = (
   return stripe;
 };
 
-// eslint-disable-next-line @typescript-eslint/explicit-module-boundary-types
-export const validateLoadParams = (params: any): LoadParams => {
+export const validateLoadParams = (params: unknown): LoadParams => {
   const errorMessage = `invalid load parameters; expected object of shape
 
     {advancedFraudSignals: boolean}
@@ -200,11 +219,13 @@ but received
     throw new Error(errorMessage);
   }
 
+  const {advancedFraudSignals} = params as Record<string, unknown>;
+
   if (
     Object.keys(params).length === 1 &&
-    typeof params.advancedFraudSignals === 'boolean'
+    typeof advancedFraudSignals === 'boolean'
   ) {
-    return params;
+    return params as LoadParams;
   }
 
   throw new Error(errorMessage);

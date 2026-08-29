@@ -373,15 +373,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'ready',
-    handler: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'ready',
-    handler?: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler?: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -389,15 +389,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -405,15 +405,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -421,15 +421,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -440,21 +440,21 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
     handler: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'loaderror',
     handler: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'loaderror',
     handler?: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -462,15 +462,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'confirm',
-    handler: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'confirm',
-    handler: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'confirm',
-    handler?: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler?: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**
@@ -478,15 +478,15 @@ export type StripeCheckoutExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'cancel',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   once(
     eventType: 'cancel',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
   off(
     eventType: 'cancel',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeCheckoutExpressCheckoutElement;
 
   /**

@@ -41,15 +41,15 @@ export interface PaymentRequest {
    */
   on(
     eventType: 'token',
-    handler: (event: PaymentRequestTokenEvent) => any
+    handler: (event: PaymentRequestTokenEvent) => unknown
   ): this;
   once(
     eventType: 'token',
-    handler: (event: PaymentRequestTokenEvent) => any
+    handler: (event: PaymentRequestTokenEvent) => unknown
   ): this;
   off(
     eventType: 'token',
-    handler?: (event: PaymentRequestTokenEvent) => any
+    handler?: (event: PaymentRequestTokenEvent) => unknown
   ): this;
 
   /**
@@ -58,15 +58,15 @@ export interface PaymentRequest {
    */
   on(
     eventType: 'paymentmethod',
-    handler: (event: PaymentRequestPaymentMethodEvent) => any
+    handler: (event: PaymentRequestPaymentMethodEvent) => unknown
   ): this;
   once(
     eventType: 'paymentmethod',
-    handler: (event: PaymentRequestPaymentMethodEvent) => any
+    handler: (event: PaymentRequestPaymentMethodEvent) => unknown
   ): this;
   off(
     eventType: 'paymentmethod',
-    handler?: (event: PaymentRequestPaymentMethodEvent) => any
+    handler?: (event: PaymentRequestPaymentMethodEvent) => unknown
   ): this;
 
   /**
@@ -75,15 +75,15 @@ export interface PaymentRequest {
    */
   on(
     eventType: 'source',
-    handler: (event: PaymentRequestSourceEvent) => any
+    handler: (event: PaymentRequestSourceEvent) => unknown
   ): this;
   once(
     eventType: 'source',
-    handler: (event: PaymentRequestSourceEvent) => any
+    handler: (event: PaymentRequestSourceEvent) => unknown
   ): this;
   off(
     eventType: 'source',
-    handler?: (event: PaymentRequestSourceEvent) => any
+    handler?: (event: PaymentRequestSourceEvent) => unknown
   ): this;
 
   /**
@@ -93,24 +93,24 @@ export interface PaymentRequest {
    * This means that you may receive a cancel event on your `PaymentRequest` object after receiving a `token`, `paymentmethod`, or `source` event.
    * If you’re using the cancel event as a hook for canceling the customer’s order, make sure you also refund the payment that you just created.
    */
-  on(eventType: 'cancel', handler: () => any): this;
-  once(eventType: 'cancel', handler: () => any): this;
-  off(eventType: 'cancel', handler?: () => any): this;
+  on(eventType: 'cancel', handler: () => unknown): this;
+  once(eventType: 'cancel', handler: () => unknown): this;
+  off(eventType: 'cancel', handler?: () => unknown): this;
 
   /**
    * The `shippingaddresschange` event is emitted from a `PaymentRequest` whenever the customer selects a new address in the browser's payment interface.
    */
   on(
     eventType: 'shippingaddresschange',
-    handler: (event: PaymentRequestShippingAddressEvent) => any
+    handler: (event: PaymentRequestShippingAddressEvent) => unknown
   ): this;
   once(
     eventType: 'shippingaddresschange',
-    handler: (event: PaymentRequestShippingAddressEvent) => any
+    handler: (event: PaymentRequestShippingAddressEvent) => unknown
   ): this;
   off(
     eventType: 'shippingaddresschange',
-    handler?: (event: PaymentRequestShippingAddressEvent) => any
+    handler?: (event: PaymentRequestShippingAddressEvent) => unknown
   ): this;
 
   /**
@@ -118,15 +118,15 @@ export interface PaymentRequest {
    */
   on(
     eventType: 'shippingoptionchange',
-    handler: (event: PaymentRequestShippingOptionEvent) => any
+    handler: (event: PaymentRequestShippingOptionEvent) => unknown
   ): this;
   once(
     eventType: 'shippingoptionchange',
-    handler: (event: PaymentRequestShippingOptionEvent) => any
+    handler: (event: PaymentRequestShippingOptionEvent) => unknown
   ): this;
   off(
     eventType: 'shippingoptionchange',
-    handler?: (event: PaymentRequestShippingOptionEvent) => any
+    handler?: (event: PaymentRequestShippingOptionEvent) => unknown
   ): this;
 }
 

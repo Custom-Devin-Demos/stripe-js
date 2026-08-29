@@ -9,15 +9,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripePaymentElementChangeEvent) => any
+    handler: (event: StripePaymentElementChangeEvent) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'change',
-    handler: (event: StripePaymentElementChangeEvent) => any
+    handler: (event: StripePaymentElementChangeEvent) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'change',
-    handler?: (event: StripePaymentElementChangeEvent) => any
+    handler?: (event: StripePaymentElementChangeEvent) => unknown
   ): StripePaymentElement;
 
   /**
@@ -25,15 +25,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'payment'}) => any
+    handler?: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -41,15 +41,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'payment'}) => any
+    handler?: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -57,15 +57,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'payment'}) => any
+    handler?: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -73,15 +73,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'payment'}) => any
+    handler?: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -89,15 +89,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'payment'; error: StripeError}) => any
+    handler: (event: {elementType: 'payment'; error: StripeError}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'payment'; error: StripeError}) => any
+    handler: (event: {elementType: 'payment'; error: StripeError}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'loaderror',
-    handler?: (event: {elementType: 'payment'; error: StripeError}) => any
+    handler?: (event: {elementType: 'payment'; error: StripeError}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -105,15 +105,15 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   once(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'payment'}) => any
+    handler: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
   off(
     eventType: 'loaderstart',
-    handler?: (event: {elementType: 'payment'}) => any
+    handler?: (event: {elementType: 'payment'}) => unknown
   ): StripePaymentElement;
 
   /**
@@ -122,7 +122,7 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'carddetailschange',
-    handler: (event: StripePaymentElementCardDetailsChangeEvent) => any
+    handler: (event: StripePaymentElementCardDetailsChangeEvent) => unknown
   ): StripePaymentElement;
 
   /**
@@ -130,7 +130,9 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'savedpaymentmethodupdate',
-    handler: (event: StripePaymentElementSavedPaymentMethodUpdateEvent) => any
+    handler: (
+      event: StripePaymentElementSavedPaymentMethodUpdateEvent
+    ) => unknown
   ): StripePaymentElement;
 
   /**
@@ -138,7 +140,9 @@ export type StripePaymentElement = StripeElementBase & {
    */
   on(
     eventType: 'savedpaymentmethodremove',
-    handler: (event: StripePaymentElementSavedPaymentMethodRemoveEvent) => any
+    handler: (
+      event: StripePaymentElementSavedPaymentMethodRemoveEvent
+    ) => unknown
   ): StripePaymentElement;
 
   /**

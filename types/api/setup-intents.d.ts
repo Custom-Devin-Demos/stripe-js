@@ -198,7 +198,7 @@ export interface SetupIntentConfirmParams {
   /**
    * This hash contains details about the Mandate to create
    */
-  mandate_data?: {[k: string]: any};
+  mandate_data?: {[k: string]: unknown};
 
   /**
    * The URL to redirect your customer back to after they authenticate on the payment method's app or site.

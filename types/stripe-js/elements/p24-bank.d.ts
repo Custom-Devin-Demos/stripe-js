@@ -11,15 +11,15 @@ export type StripeP24BankElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeP24BankElementChangeEvent) => any
+    handler: (event: StripeP24BankElementChangeEvent) => unknown
   ): StripeP24BankElement;
   once(
     eventType: 'change',
-    handler: (event: StripeP24BankElementChangeEvent) => any
+    handler: (event: StripeP24BankElementChangeEvent) => unknown
   ): StripeP24BankElement;
   off(
     eventType: 'change',
-    handler: (event: StripeP24BankElementChangeEvent) => any
+    handler: (event: StripeP24BankElementChangeEvent) => unknown
   ): StripeP24BankElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeP24BankElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   off(
     eventType: 'ready',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeP24BankElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   off(
     eventType: 'focus',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeP24BankElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   off(
     eventType: 'blur',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeP24BankElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
   off(
     eventType: 'escape',
-    handler: (event: {elementType: 'p24Bank'}) => any
+    handler: (event: {elementType: 'p24Bank'}) => unknown
   ): StripeP24BankElement;
 
   /**

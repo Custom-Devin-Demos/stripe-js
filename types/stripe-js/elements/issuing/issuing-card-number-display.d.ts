@@ -15,7 +15,7 @@ export type StripeIssuingCardNumberDisplayElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'issuingCardNumberDisplay'}) => any
+    handler: (event: {elementType: 'issuingCardNumberDisplay'}) => unknown
   ): StripeIssuingCardNumberDisplayElement;
 };
 
