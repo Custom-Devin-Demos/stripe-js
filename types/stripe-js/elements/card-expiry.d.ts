@@ -11,15 +11,15 @@ export type StripeCardExpiryElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeCardExpiryElementChangeEvent) => any
+    handler: (event: StripeCardExpiryElementChangeEvent) => unknown
   ): StripeCardExpiryElement;
   once(
     eventType: 'change',
-    handler: (event: StripeCardExpiryElementChangeEvent) => any
+    handler: (event: StripeCardExpiryElementChangeEvent) => unknown
   ): StripeCardExpiryElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeCardExpiryElementChangeEvent) => any
+    handler?: (event: StripeCardExpiryElementChangeEvent) => unknown
   ): StripeCardExpiryElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeCardExpiryElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'cardExpiry'}) => any
+    handler?: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeCardExpiryElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'cardExpiry'}) => any
+    handler?: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeCardExpiryElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'cardExpiry'}) => any
+    handler?: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeCardExpiryElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'cardExpiry'}) => any
+    handler: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'cardExpiry'}) => any
+    handler?: (event: {elementType: 'cardExpiry'}) => unknown
   ): StripeCardExpiryElement;
 
   /**

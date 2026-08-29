@@ -13,15 +13,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeCardElementChangeEvent) => any
+    handler: (event: StripeCardElementChangeEvent) => unknown
   ): StripeCardElement;
   once(
     eventType: 'change',
-    handler: (event: StripeCardElementChangeEvent) => any
+    handler: (event: StripeCardElementChangeEvent) => unknown
   ): StripeCardElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeCardElementChangeEvent) => any
+    handler?: (event: StripeCardElementChangeEvent) => unknown
   ): StripeCardElement;
 
   /**
@@ -29,15 +29,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'card'}) => any
+    handler?: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
 
   /**
@@ -45,15 +45,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'card'}) => any
+    handler?: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
 
   /**
@@ -61,15 +61,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'card'}) => any
+    handler?: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
 
   /**
@@ -77,15 +77,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'card'}) => any
+    handler?: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
 
   /**
@@ -93,15 +93,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'networkschange',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'networkschange',
-    handler: (event: {elementType: 'card'}) => any
+    handler: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'networkschange',
-    handler?: (event: {elementType: 'card'}) => any
+    handler?: (event: {elementType: 'card'}) => unknown
   ): StripeCardElement;
 
   /**
@@ -109,15 +109,15 @@ export type StripeCardElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'card'; error: StripeError}) => any
+    handler: (event: {elementType: 'card'; error: StripeError}) => unknown
   ): StripeCardElement;
   once(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'card'; error: StripeError}) => any
+    handler: (event: {elementType: 'card'; error: StripeError}) => unknown
   ): StripeCardElement;
   off(
     eventType: 'loaderror',
-    handler?: (event: {elementType: 'card'; error: StripeError}) => any
+    handler?: (event: {elementType: 'card'; error: StripeError}) => unknown
   ): StripeCardElement;
 
   /**

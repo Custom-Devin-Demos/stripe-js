@@ -28,7 +28,7 @@ export type StripePaymentMethodMessagingElement = {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'paymentMethodMessaging'}) => any
+    handler: (event: {elementType: 'paymentMethodMessaging'}) => unknown
   ): StripePaymentMethodMessagingElement;
 };
 

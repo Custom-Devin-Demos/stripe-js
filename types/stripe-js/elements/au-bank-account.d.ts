@@ -11,15 +11,15 @@ export type StripeAuBankAccountElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeAuBankAccountElementChangeEvent) => any
+    handler: (event: StripeAuBankAccountElementChangeEvent) => unknown
   ): StripeAuBankAccountElement;
   once(
     eventType: 'change',
-    handler: (event: StripeAuBankAccountElementChangeEvent) => any
+    handler: (event: StripeAuBankAccountElementChangeEvent) => unknown
   ): StripeAuBankAccountElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeAuBankAccountElementChangeEvent) => any
+    handler?: (event: StripeAuBankAccountElementChangeEvent) => unknown
   ): StripeAuBankAccountElement;
 
   /**
@@ -27,15 +27,15 @@ export type StripeAuBankAccountElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'auBankAccount'}) => any
+    handler?: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
 
   /**
@@ -43,15 +43,15 @@ export type StripeAuBankAccountElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'auBankAccount'}) => any
+    handler?: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
 
   /**
@@ -59,15 +59,15 @@ export type StripeAuBankAccountElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'auBankAccount'}) => any
+    handler?: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
 
   /**
@@ -75,15 +75,15 @@ export type StripeAuBankAccountElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'auBankAccount'}) => any
+    handler: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'auBankAccount'}) => any
+    handler?: (event: {elementType: 'auBankAccount'}) => unknown
   ): StripeAuBankAccountElement;
 
   /**

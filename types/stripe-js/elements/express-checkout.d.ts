@@ -8,15 +8,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'ready',
-    handler: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'ready',
-    handler?: (event: StripeExpressCheckoutElementReadyEvent) => any
+    handler?: (event: StripeExpressCheckoutElementReadyEvent) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -24,15 +24,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'click',
-    handler: (event: StripeExpressCheckoutElementClickEvent) => any
+    handler: (event: StripeExpressCheckoutElementClickEvent) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'click',
-    handler: (event: StripeExpressCheckoutElementClickEvent) => any
+    handler: (event: StripeExpressCheckoutElementClickEvent) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'click',
-    handler?: (event: StripeExpressCheckoutElementClickEvent) => any
+    handler?: (event: StripeExpressCheckoutElementClickEvent) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -40,15 +40,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -56,15 +56,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -72,15 +72,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -91,21 +91,21 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
     handler: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'loaderror',
     handler: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'loaderror',
     handler?: (event: {
       elementType: 'expressCheckout';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -113,15 +113,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'confirm',
-    handler: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'confirm',
-    handler: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'confirm',
-    handler?: (event: StripeExpressCheckoutElementConfirmEvent) => any
+    handler?: (event: StripeExpressCheckoutElementConfirmEvent) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -129,15 +129,15 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'cancel',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'cancel',
-    handler: (event: {elementType: 'expressCheckout'}) => any
+    handler: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'cancel',
-    handler?: (event: {elementType: 'expressCheckout'}) => any
+    handler?: (event: {elementType: 'expressCheckout'}) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -147,19 +147,19 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
     eventType: 'shippingaddresschange',
     handler: (
       event: StripeExpressCheckoutElementShippingAddressChangeEvent
-    ) => any
+    ) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'shippingaddresschange',
     handler: (
       event: StripeExpressCheckoutElementShippingAddressChangeEvent
-    ) => any
+    ) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'shippingaddresschange',
     handler?: (
       event: StripeExpressCheckoutElementShippingAddressChangeEvent
-    ) => any
+    ) => unknown
   ): StripeExpressCheckoutElement;
 
   /**
@@ -167,17 +167,21 @@ export type StripeExpressCheckoutElement = StripeElementBase & {
    */
   on(
     eventType: 'shippingratechange',
-    handler: (event: StripeExpressCheckoutElementShippingRateChangeEvent) => any
+    handler: (
+      event: StripeExpressCheckoutElementShippingRateChangeEvent
+    ) => unknown
   ): StripeExpressCheckoutElement;
   once(
     eventType: 'shippingratechange',
-    handler: (event: StripeExpressCheckoutElementShippingRateChangeEvent) => any
+    handler: (
+      event: StripeExpressCheckoutElementShippingRateChangeEvent
+    ) => unknown
   ): StripeExpressCheckoutElement;
   off(
     eventType: 'shippingratechange',
     handler?: (
       event: StripeExpressCheckoutElementShippingRateChangeEvent
-    ) => any
+    ) => unknown
   ): StripeExpressCheckoutElement;
 
   /**

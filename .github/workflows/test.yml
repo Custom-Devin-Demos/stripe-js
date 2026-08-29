@@ -15,6 +15,7 @@ jobs:
     - run: yarn install --frozen-lockfile
     - run: yarn run lint
     - run: yarn run typecheck
+    - run: yarn run test:type-level
     - run: yarn run test:unit
     - run: yarn run build && yarn run test:package-types
     - run: yarn run test:types

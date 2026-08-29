@@ -28,7 +28,7 @@ export type StripeAffirmMessageElement = {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'affirmMessage'}) => any
+    handler: (event: {elementType: 'affirmMessage'}) => unknown
   ): StripeAffirmMessageElement;
 };
 

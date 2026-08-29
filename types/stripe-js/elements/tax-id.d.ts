@@ -7,15 +7,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeTaxIdElementChangeEvent) => any
+    handler: (event: StripeTaxIdElementChangeEvent) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'change',
-    handler: (event: StripeTaxIdElementChangeEvent) => any
+    handler: (event: StripeTaxIdElementChangeEvent) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeTaxIdElementChangeEvent) => any
+    handler?: (event: StripeTaxIdElementChangeEvent) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -23,15 +23,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'taxId'}) => any
+    handler?: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -39,15 +39,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'taxId'}) => any
+    handler?: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -55,15 +55,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'taxId'}) => any
+    handler?: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -71,15 +71,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'taxId'}) => any
+    handler?: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -87,15 +87,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'taxId'; error: StripeError}) => any
+    handler: (event: {elementType: 'taxId'; error: StripeError}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'taxId'; error: StripeError}) => any
+    handler: (event: {elementType: 'taxId'; error: StripeError}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'loaderror',
-    handler?: (event: {elementType: 'taxId'; error: StripeError}) => any
+    handler?: (event: {elementType: 'taxId'; error: StripeError}) => unknown
   ): StripeTaxIdElement;
 
   /**
@@ -103,15 +103,15 @@ export type StripeTaxIdElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   once(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'taxId'}) => any
+    handler: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
   off(
     eventType: 'loaderstart',
-    handler?: (event: {elementType: 'taxId'}) => any
+    handler?: (event: {elementType: 'taxId'}) => unknown
   ): StripeTaxIdElement;
 
   /**

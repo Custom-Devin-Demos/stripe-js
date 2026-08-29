@@ -286,7 +286,7 @@ export interface PaymentIntentConfirmParams {
   /**
    * This hash contains details about the Mandate to create
    */
-  mandate_data?: {[k: string]: any};
+  mandate_data?: {[k: string]: unknown};
 
   /**
    * Email address that the receipt for the resulting payment will be sent to.

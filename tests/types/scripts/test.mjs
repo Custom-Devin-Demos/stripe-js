@@ -45,6 +45,8 @@ for (const version of VERSIONS) {
     : `ts${version.substring(0, 3)}`;
   await $`yarn add -s --no-progress @types/node@${tag}`;
 
-  await $`yarn run tsc --strict --noEmit src/valid.ts`;
-  await $`yarn run tsc --strict --noEmit src/invalid.ts`;
+  // Compile through project files: newer TypeScript versions refuse to run
+  // when a tsconfig.json is in scope but files are passed on the command line.
+  await $`yarn run tsc -p tsconfig.valid.json`;
+  await $`yarn run tsc -p tsconfig.invalid.json`;
 }

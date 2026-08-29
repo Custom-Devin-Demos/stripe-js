@@ -7,6 +7,8 @@ import {
   StripeExpressCheckoutElement,
   StripeElementsOptions,
   StripeCurrencySelectorElement,
+  CreatePaymentMethodCardData,
+  CreatePaymentMethodFromElement,
 } from '../../../types';
 import {ApplePayUpdateOption} from '../../../types/stripe-js/elements/apple-pay';
 
@@ -429,38 +431,23 @@ stripe.createEphemeralKeyNonce({});
 // @ts-expect-error: Expected 1 arguments, but got 0
 stripe.createEphemeralKeyNonce();
 
-// @ts-expect-error type and element are incompatible
-stripe.createPaymentMethod({
+const createPaymentMethodTypeAndElement: CreatePaymentMethodCardData = {
   type: 'card',
+  // @ts-expect-error type and element are incompatible
   element: cardElement,
-  params: {
-    billing_details: {
-      address: '',
-    },
-  },
-});
+};
 
-// @ts-expect-error type and elements are incompatible
-stripe.createPaymentMethod({
+const createPaymentMethodTypeAndElements: CreatePaymentMethodCardData = {
   type: 'card',
-  elements: elements,
-  params: {
-    billing_details: {
-      address: '',
-    },
-  },
-});
+  // @ts-expect-error type and elements are incompatible
+  elements,
+};
 
-// @ts-expect-error element and elements are incompatible
-stripe.createPaymentMethod({
+const createPaymentMethodElementAndElements: CreatePaymentMethodFromElement = {
   element: cardElement,
-  elements: elements,
-  params: {
-    billing_details: {
-      address: '',
-    },
-  },
-});
+  // @ts-expect-error element and elements are incompatible
+  elements,
+};
 
 stripe
   .createConfirmationToken({

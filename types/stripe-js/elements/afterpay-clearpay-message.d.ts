@@ -28,7 +28,7 @@ export type StripeAfterpayClearpayMessageElement = {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'afterpayClearpayMessage'}) => any
+    handler: (event: {elementType: 'afterpayClearpayMessage'}) => unknown
   ): StripeAfterpayClearpayMessageElement;
 };
 

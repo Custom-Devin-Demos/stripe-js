@@ -8,15 +8,15 @@ export type StripePaymentRequestButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'click',
-    handler: (event: StripePaymentRequestButtonElementClickEvent) => any
+    handler: (event: StripePaymentRequestButtonElementClickEvent) => unknown
   ): StripePaymentRequestButtonElement;
   once(
     eventType: 'click',
-    handler: (event: StripePaymentRequestButtonElementClickEvent) => any
+    handler: (event: StripePaymentRequestButtonElementClickEvent) => unknown
   ): StripePaymentRequestButtonElement;
   off(
     eventType: 'click',
-    handler?: (event: StripePaymentRequestButtonElementClickEvent) => any
+    handler?: (event: StripePaymentRequestButtonElementClickEvent) => unknown
   ): StripePaymentRequestButtonElement;
 
   /**
@@ -24,15 +24,15 @@ export type StripePaymentRequestButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'paymentRequestButton'}) => any
+    handler?: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
 
   /**
@@ -40,15 +40,15 @@ export type StripePaymentRequestButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'paymentRequestButton'}) => any
+    handler?: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
 
   /**
@@ -56,15 +56,15 @@ export type StripePaymentRequestButtonElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'paymentRequestButton'}) => any
+    handler: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'paymentRequestButton'}) => any
+    handler?: (event: {elementType: 'paymentRequestButton'}) => unknown
   ): StripePaymentRequestButtonElement;
 
   /**

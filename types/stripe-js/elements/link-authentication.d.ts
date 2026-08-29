@@ -7,15 +7,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeLinkAuthenticationElementChangeEvent) => any
+    handler: (event: StripeLinkAuthenticationElementChangeEvent) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'change',
-    handler: (event: StripeLinkAuthenticationElementChangeEvent) => any
+    handler: (event: StripeLinkAuthenticationElementChangeEvent) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeLinkAuthenticationElementChangeEvent) => any
+    handler?: (event: StripeLinkAuthenticationElementChangeEvent) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -23,15 +23,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'linkAuthentication'}) => any
+    handler?: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -39,15 +39,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'linkAuthentication'}) => any
+    handler?: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -55,15 +55,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'linkAuthentication'}) => any
+    handler?: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -71,15 +71,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'linkAuthentication'}) => any
+    handler?: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -90,21 +90,21 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
     handler: (event: {
       elementType: 'linkAuthentication';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'loaderror',
     handler: (event: {
       elementType: 'linkAuthentication';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'loaderror',
     handler?: (event: {
       elementType: 'linkAuthentication';
       error: StripeError;
-    }) => any
+    }) => unknown
   ): StripeLinkAuthenticationElement;
 
   /**
@@ -112,15 +112,15 @@ export type StripeLinkAuthenticationElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   once(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'linkAuthentication'}) => any
+    handler: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
   off(
     eventType: 'loaderstart',
-    handler?: (event: {elementType: 'linkAuthentication'}) => any
+    handler?: (event: {elementType: 'linkAuthentication'}) => unknown
   ): StripeLinkAuthenticationElement;
 };
 

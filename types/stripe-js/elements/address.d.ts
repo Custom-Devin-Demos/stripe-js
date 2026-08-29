@@ -7,15 +7,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'change',
-    handler: (event: StripeAddressElementChangeEvent) => any
+    handler: (event: StripeAddressElementChangeEvent) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'change',
-    handler: (event: StripeAddressElementChangeEvent) => any
+    handler: (event: StripeAddressElementChangeEvent) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'change',
-    handler?: (event: StripeAddressElementChangeEvent) => any
+    handler?: (event: StripeAddressElementChangeEvent) => unknown
   ): StripeAddressElement;
 
   /**
@@ -23,15 +23,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'ready',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'ready',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'ready',
-    handler?: (event: {elementType: 'address'}) => any
+    handler?: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
 
   /**
@@ -39,15 +39,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'focus',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'focus',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'focus',
-    handler?: (event: {elementType: 'address'}) => any
+    handler?: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
 
   /**
@@ -55,15 +55,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'blur',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'blur',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'blur',
-    handler?: (event: {elementType: 'address'}) => any
+    handler?: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
 
   /**
@@ -71,15 +71,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'escape',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'escape',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'escape',
-    handler?: (event: {elementType: 'address'}) => any
+    handler?: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
 
   /**
@@ -87,15 +87,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'address'; error: StripeError}) => any
+    handler: (event: {elementType: 'address'; error: StripeError}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'loaderror',
-    handler: (event: {elementType: 'address'; error: StripeError}) => any
+    handler: (event: {elementType: 'address'; error: StripeError}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'loaderror',
-    handler?: (event: {elementType: 'address'; error: StripeError}) => any
+    handler?: (event: {elementType: 'address'; error: StripeError}) => unknown
   ): StripeAddressElement;
 
   /**
@@ -103,15 +103,15 @@ export type StripeAddressElement = StripeElementBase & {
    */
   on(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   once(
     eventType: 'loaderstart',
-    handler: (event: {elementType: 'address'}) => any
+    handler: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
   off(
     eventType: 'loaderstart',
-    handler?: (event: {elementType: 'address'}) => any
+    handler?: (event: {elementType: 'address'}) => unknown
   ): StripeAddressElement;
 
   /**

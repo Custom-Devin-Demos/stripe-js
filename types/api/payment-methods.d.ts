@@ -173,7 +173,7 @@ export namespace PaymentMethod {
     /**
      * If this Card is part of a card wallet, this contains the details of the card wallet.
      */
-    wallet: null | {[k: string]: any};
+    wallet: null | {[k: string]: unknown};
   }
 
   export namespace Card {
